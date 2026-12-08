@@ -69,7 +69,7 @@ The UART uses the 60-pin connector on the left side of the PC-1500(A):
 |---|---|---|
 | PC7 | 10 | TX: PC-1500 output |
 | PB2 (CMT IN) | 27 | RX: PC-1500 input (default) |
-| PB0 | 9 | RX: alternative input, needs the CE-150 modification |
+| PB0 | 9 | RX: alternative input, needs PC-1500/CE-150 modification |
 | GND | 52–55 | ground, connect to the ground of the other device |
 
 ![60-pin connector of the PC-1500 with the UART pins](img/pc1500_60pin_connector.png)
